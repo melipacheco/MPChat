@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+servidor
+servidor_test
+
+archivos_recibidos/
+
+.vscode/
+.idea/
